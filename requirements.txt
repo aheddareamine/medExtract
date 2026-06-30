@@ -1,0 +1,7 @@
+instructor
+pydantic
+rapidfuzz
+fhir-resources
+pandas
+groq
+python-dotenv

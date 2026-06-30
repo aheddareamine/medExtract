@@ -1,0 +1,65 @@
+drug_name,atc_code,atc_description
+metformin,A10BA02,Metformin
+insulin glargine,A10AE04,Insulin glargine
+insulin aspart,A10AB05,Insulin aspart
+insulin detemir,A10AE05,Insulin detemir
+sitagliptin,A10BH01,Sitagliptin
+empagliflozin,A10BK03,Empagliflozin
+glibenclamide,A10BB01,Glibenclamide
+glimepiride,A10BB12,Glimepiride
+lisinopril,C09AA03,Lisinopril
+ramipril,C09AA05,Ramipril
+enalapril,C09AA02,Enalapril
+losartan,C09CA01,Losartan
+valsartan,C09CA03,Valsartan
+amlodipine,C08CA01,Amlodipine
+nifedipine,C08CA05,Nifedipine
+bisoprolol,C07AB07,Bisoprolol
+metoprolol,C07AB02,Metoprolol
+atenolol,C07AB03,Atenolol
+carvedilol,C07AG02,Carvedilol
+hydrochlorothiazide,C03AA03,Hydrochlorothiazide
+furosemide,C03CA01,Furosemide
+lasix,C03CA01,Furosemide
+spironolactone,C03DA01,Spironolactone
+eplerenone,C03DA04,Eplerenone
+digoxin,C01AA05,Digoxin
+aspirin,B01AC06,Acetylsalicylic acid
+acetylsalicylic acid,B01AC06,Acetylsalicylic acid
+warfarin,B01AA03,Warfarin
+apixaban,B01AF02,Apixaban
+rivaroxaban,B01AF01,Rivaroxaban
+atorvastatin,C10AA05,Atorvastatin
+simvastatin,C10AA01,Simvastatin
+rosuvastatin,C10AA07,Rosuvastatin
+omeprazole,A02BC01,Omeprazole
+pantoprazole,A02BC02,Pantoprazole
+esomeprazole,A02BC05,Esomeprazole
+paracetamol,N02BE01,Paracetamol
+acetaminophen,N02BE01,Paracetamol
+ibuprofen,M01AE01,Ibuprofen
+naproxen,M01AE02,Naproxen
+diclofenac,M01AB05,Diclofenac
+tramadol,N02AX02,Tramadol
+morphine,N02AA01,Morphine
+codeine,R05DA04,Codeine
+amoxicillin,J01CA04,Amoxicillin
+co-amoxiclav,J01CR02,Amoxicillin and enzyme inhibitor
+amoxicillin clavulanate,J01CR02,Amoxicillin and enzyme inhibitor
+azithromycin,J01FA10,Azithromycin
+clarithromycin,J01FA09,Clarithromycin
+doxycycline,J01AA02,Doxycycline
+ciprofloxacin,J01MA02,Ciprofloxacin
+levofloxacin,J01MA12,Levofloxacin
+ceftriaxone,J01DD04,Ceftriaxone
+prednisolone,H02AB06,Prednisolone
+dexamethasone,H02AB02,Dexamethasone
+salbutamol,R03AC02,Salbutamol
+albuterol,R03AC02,Salbutamol
+tiotropium,R03BB04,Tiotropium
+levothyroxine,H03AA01,Levothyroxine
+allopurinol,M04AA01,Allopurinol
+gabapentin,N03AX12,Gabapentin
+pregabalin,N03AX16,Pregabalin
+sertraline,N06AB06,Sertraline
+fluoxetine,N06AB03,Fluoxetine
